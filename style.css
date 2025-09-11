@@ -64,12 +64,13 @@ body {
 }
 
 .mycontent h1 {
-    font-size: 60px;
+    font-size: 100px;
     color: #fff;
     margin-bottom: 15px;
+    padding: 0 10px;
     text-align: center;
     font-weight: 500;
-    flex-wrap: wrap;
+    word-wrap: break-word;
 }
 
 .mycontent p {
